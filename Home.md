@@ -7,7 +7,7 @@ NexDes - Menggerakan Desa Menuju Masa Depan Digital
 </div>
 
 ## Table of Contents
-* Project Brief
+* [Project Brief](https://github.com/Bayyeee/CP1/wiki/Project-Brief)
 * API Documentation
 
 ## Our Documents
