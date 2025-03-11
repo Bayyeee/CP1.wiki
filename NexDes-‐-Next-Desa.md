@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://github.com/user-attachments/assets/52fc85d5-c9f9-46c2-abc5-c6598e2c4679" width="400"/>
 
-### NexDes - Menggerakan Desa Menuju Masa Depan Digital
+NexDes - Menggerakan Desa Menuju Masa Depan Digital
 
 ***
 </div>
